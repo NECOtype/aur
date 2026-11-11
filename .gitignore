@@ -5,6 +5,7 @@
 # except...
 !*/PKGBUILD
 !*/LICENSE
+!*/LICENSES
 !*/REUSE.toml
 !*/.SRCINFO
 !*/.nvchecker.toml
