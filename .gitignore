@@ -1,4 +1,10 @@
+# ignore all these
 *.tar*
 */*
+
+# except...
 !*/PKGBUILD
+!*/LICENSE
+!*/REUSE.toml
 !*/.SRCINFO
+!*/.nvchecker.toml
