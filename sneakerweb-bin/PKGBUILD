@@ -1,0 +1,20 @@
+# Maintainer: NECOdes <henlo at necodes dot tf>
+
+pkgname=sneakerweb-bin
+_pkgname=${pkgname%-bin}
+pkgver=1.3.0
+pkgrel=1
+pkgdesc="A command-line application for the sneakerweb."
+arch=('x86_64')
+url="https://sneakerweb.org"
+license=('MIT')
+depends=()
+provides=("sneakerweb-bin=${pkgver}" 'sneakerweb')
+conflicts=("${_pkgname}" "${_pkgname}-git")
+options=("!debug")
+source=("sneakerweb-${pkgver}::${url}/assets/downloads/${pkgver}/${arch}-unknown-linux-gnu/sneakerweb")
+sha256sums=('8e78decfbef9d8be786a8bbaed0df9650faeb6f0c13a5b1c5779cee548500ed8')
+
+package() {
+	install -Dm755 "$srcdir/sneakerweb-${pkgver}" "$pkgdir/usr/bin/sneakerweb"
+}

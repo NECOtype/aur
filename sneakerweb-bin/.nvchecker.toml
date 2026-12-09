@@ -1,0 +1,4 @@
+[sneakerweb-bin]
+source = "regex"
+url = "https://sneakerweb.org/downloads"
+regex = "sneakerweb-([\\d.]+)-x86_64-unknown-linux-gnu"
